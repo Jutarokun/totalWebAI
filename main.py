@@ -53,7 +53,7 @@ THEMES = [
 
 app = FastAPI(title=APP_TITLE)
 
-global app_content
+# Global variable to store the current HTML content
 app_content = ""
 
 @app.get("/", response_class=HTMLResponse)
@@ -65,14 +65,7 @@ async def generate_initial(request: Request):
         selected_theme = random.choice(THEMES)
         company_types = ["TechNova Solutions", "Quantum Dynamics", "Digital Horizons", "Nexus Innovations", "Crystal Labs", "Vertex Systems", "Pulse Creative", "Echo Technologies", "Stellar Enterprises", "Prism Solutions"]
         selected_company = random.choice(company_types)
-        
-        payload = {
-            "company": selected_company,
-            "theme": selected_theme,
-            "model": OPENROUTER_MODEL,
-            "extra": "Initial generation"
-        }
-        
+
         logger.info(f"🔄 Generating initial HTML content for {selected_company} with {selected_theme} theme...")
         async with httpx.AsyncClient(timeout=30) as client:
             response = await client.post(

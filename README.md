@@ -105,14 +105,6 @@ Turns out the answers are: Yes, surprisingly yes, very creative, and controlled 
 - Don't use this for actual business websites
 - I am not responsible for any existential crises caused by AI-generated content
 
-## 🎈 Contributing
-
-If you want to make this joke even more elaborate:
-1. Fork it
-2. Add more chaos
-3. Submit a PR
-4. Question your life choices
-
 ## 📜 License
 
 MIT License - Because sharing jokes is caring.
